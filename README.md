@@ -39,9 +39,6 @@ Add both files to your user's VS Code prompts folder:
 C:\Users\<username>\AppData\Roaming\Code\User\prompts\
 ```
 
-### Option 3: Global Profile (Organization-Wide)
-Add to a shared organization path and configure in your Claude Code setup.
-
 ## Usage
 
 These files guide Claude Code in understanding your development standards. Place them in your preferred location and Claude will apply these guidelines when working with your AL project.
